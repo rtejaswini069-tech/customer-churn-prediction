@@ -1,0 +1,32 @@
+# Validation and Evidence
+
+## 1. Expected Result
+
+- Model limitations should be identified and documented.
+- Majority Baseline and Logistic Regression results should be compared.
+- Confusion matrices should be analysed to identify prediction errors.
+- Customer retention recommendations should be prepared.
+- Final observations and conclusions should be documented.
+
+## 2. Observed Result
+
+- Majority Baseline achieved 81.25% accuracy.
+- Logistic Regression achieved 78.12% accuracy.
+- Both models achieved 0.00 precision, recall and F1-score for the churn class.
+- Both models failed to identify actual churn customers.
+- Model limitations and customer retention recommendations were successfully documented.
+
+## 3. Evidence
+
+The following screenshots are provided as evidence of task completion:
+
+1. Screenshot of the model performance comparison table.
+2. Screenshot of the Majority Baseline and Logistic Regression confusion matrices.
+3. Screenshot of the model limitations table.
+4. Screenshot of the customer retention recommendations table.
+5. Screenshot of the final conclusion in the Jupyter Notebook.
+
+## 4. Validation Status
+
+The documentation and recommendation tables were successfully prepared. Model evaluation results were reviewed 
+and recorded for future improvement.
